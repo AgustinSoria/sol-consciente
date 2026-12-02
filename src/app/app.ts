@@ -6,7 +6,6 @@ import { Footer } from './components/footer/footer';
 import { Hero } from './sections/hero/hero';
 import { About } from './sections/about/about';
 import { Wellness } from './sections/wellness/wellness';
-import { RealEstate } from './sections/real-estate/real-estate';
 import { WombRitual } from './sections/womb-ritual/womb-ritual';
 import { Contact } from './sections/contact/contact';
 
@@ -18,7 +17,6 @@ import { Contact } from './sections/contact/contact';
     Hero,
     About,
     Wellness,
-    RealEstate,
     WombRitual,
     Contact,
     Footer],

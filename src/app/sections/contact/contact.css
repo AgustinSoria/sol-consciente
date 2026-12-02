@@ -1,0 +1,475 @@
+
+:host {
+  display: block;
+}
+
+/* =========================================
+   CONTACT — SECCIÓN GENERAL
+========================================= */
+
+.contact-section {
+  position: relative;
+  overflow: hidden;
+
+  padding-block: var(--section-space);
+
+  background-color: var(--color-ivory);
+}
+
+/* =========================================
+   LAYOUT PRINCIPAL
+========================================= */
+
+.contact-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 0.95fr);
+
+  align-items: center;
+
+  gap: clamp(3rem, 8vw, 8rem);
+}
+
+/* =========================================
+   CONTENIDO
+========================================= */
+
+.contact-content {
+  max-width: 620px;
+}
+
+/* Eyebrow */
+
+.contact-content .eyebrow {
+  display: inline-flex;
+  align-items: center;
+
+  margin-bottom: 1.5rem;
+
+  color: var(--color-violet);
+
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  line-height: 1.6;
+}
+
+/* Título principal */
+
+.contact-content h2 {
+  max-width: 620px;
+
+  margin-bottom: 1.7rem;
+
+  color: var(--color-plum);
+
+  font-family: var(--font-heading);
+  font-size: clamp(3.3rem, 5.5vw, 5.7rem);
+  font-weight: 500;
+  letter-spacing: -0.045em;
+  line-height: 0.98;
+}
+
+.contact-content h2 span {
+  display: block;
+
+  color: var(--color-violet);
+
+  font-style: italic;
+  font-weight: 400;
+}
+
+/* Descripción */
+
+.contact-description {
+  max-width: 490px;
+
+  margin-bottom: 1.5rem;
+
+  color: var(--color-text-muted);
+
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  line-height: 1.95;
+}
+
+/* Frase complementaria */
+
+.contact-note {
+  margin: 0;
+
+  color: var(--color-plum);
+
+  font-family: var(--font-heading);
+  font-size: 1.4rem;
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+/* =========================================
+   TARJETA DE CONTACTO
+========================================= */
+
+.contact-card {
+  position: relative;
+
+  display: flex;
+  flex-direction: column;
+
+  min-width: 0;
+
+  padding: clamp(1.8rem, 3.5vw, 3rem);
+
+  border: 1px solid rgb(48 43 70 / 5%);
+  border-radius: var(--radius-card);
+
+  background-color: var(--color-lavender);
+
+  box-shadow: var(--shadow-soft);
+}
+
+/* =========================================
+   ENCABEZADO DE TARJETA
+========================================= */
+
+.contact-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  padding-bottom: 1.5rem;
+
+  border-bottom: 1px solid rgb(48 43 70 / 12%);
+
+  color: var(--color-text-muted);
+
+  font-family: var(--font-body);
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+}
+
+.contact-decoration {
+  color: var(--color-violet);
+
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+/* =========================================
+   CONTENIDO DE TARJETA
+========================================= */
+
+.contact-card-content {
+  padding-block: 2rem;
+}
+
+.contact-card-content h3 {
+  margin-bottom: 0.7rem;
+
+  color: var(--color-plum);
+
+  font-family: var(--font-heading);
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  font-weight: 500;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+}
+
+.contact-card-content > p {
+  max-width: 370px;
+
+  margin-bottom: 2rem;
+
+  color: var(--color-text-muted);
+
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  line-height: 1.85;
+}
+
+/* =========================================
+   OPCIONES DE CONTACTO
+========================================= */
+
+.contact-option {
+  display: flex;
+  align-items: center;
+
+  gap: 1rem;
+
+  width: 100%;
+
+  padding: 1rem;
+
+  border: 1px solid rgb(48 43 70 / 9%);
+  border-radius: var(--radius-small);
+
+  background-color: var(--color-ivory);
+
+  color: var(--color-plum);
+
+  transition:
+    border-color var(--transition-base),
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
+}
+
+.contact-option + .contact-option {
+  margin-top: 0.85rem;
+}
+
+.contact-option:hover {
+  border-color: var(--color-violet);
+
+  box-shadow: var(--shadow-soft);
+
+  transform: translateY(-2px);
+}
+
+/* Icono */
+
+.contact-option-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  flex-shrink: 0;
+
+  width: 44px;
+  height: 44px;
+
+  border-radius: 50%;
+
+  background-color: var(--color-lavender);
+
+  color: var(--color-violet);
+
+  font-size: 1.4rem;
+}
+
+/* Texto */
+
+.contact-option-text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  min-width: 0;
+
+  gap: 0.2rem;
+}
+
+.contact-option-text strong {
+  color: var(--color-plum);
+
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.contact-option-text small {
+  color: var(--color-text-muted);
+
+  font-family: var(--font-body);
+  font-size: 0.7rem;
+  line-height: 1.5;
+}
+
+/* Flecha */
+
+.contact-option-arrow {
+  flex-shrink: 0;
+
+  color: var(--color-violet);
+
+  font-size: 1.15rem;
+
+  transition: transform var(--transition-base);
+}
+
+.contact-option:hover .contact-option-arrow {
+  transform: translate(3px, -3px);
+}
+
+/* =========================================
+   PIE DE TARJETA
+========================================= */
+
+.contact-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 0.4rem;
+
+  padding-top: 1.3rem;
+
+  border-top: 1px solid rgb(48 43 70 / 12%);
+
+  color: var(--color-text-muted);
+
+  font-family: var(--font-body);
+  font-size: 0.57rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+}
+
+/* =========================================
+   FRASE DE CIERRE
+========================================= */
+
+.contact-closing {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 1.2rem;
+
+  margin-top: clamp(4rem, 7vw, 6rem);
+}
+
+.contact-closing-line {
+  width: clamp(30px, 8vw, 100px);
+  height: 1px;
+
+  background-color: var(--color-border);
+}
+
+.contact-closing p {
+  margin: 0;
+
+  color: var(--color-plum);
+
+  font-family: var(--font-heading);
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+  font-style: italic;
+  font-weight: 500;
+  text-align: center;
+}
+
+.contact-closing-mark {
+  color: var(--color-violet);
+
+  font-size: 1.2rem;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .contact-layout {
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 0.9fr);
+
+    gap: 2.5rem;
+  }
+
+  .contact-content h2 {
+    font-size: clamp(3rem, 5.5vw, 4.2rem);
+  }
+
+  .contact-card {
+    padding: 1.8rem;
+  }
+
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .contact-section {
+    padding-block: 2.8rem 3.5rem;
+  }
+
+  .contact-layout {
+    grid-template-columns: minmax(0, 1fr);
+
+    gap: 2.5rem;
+  }
+
+  .contact-content h2 {
+    font-size: clamp(3rem, 11vw, 4.3rem);
+  }
+
+  .contact-description {
+    font-size: 0.88rem;
+    line-height: 1.85;
+  }
+
+  .contact-note {
+    font-size: 1.25rem;
+  }
+
+  .contact-card {
+    padding: 1.5rem;
+  }
+
+  .contact-card-content {
+    padding-block: 1.7rem;
+  }
+
+  .contact-card-content h3 {
+    font-size: 2.8rem;
+  }
+
+  .contact-option {
+    gap: 0.75rem;
+    padding: 0.85rem;
+  }
+
+  .contact-option-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  .contact-option-text strong {
+    font-size: 0.75rem;
+  }
+
+  .contact-option-text small {
+    font-size: 0.65rem;
+  }
+
+  .contact-card-footer {
+    font-size: 0.5rem;
+  }
+
+  .contact-closing {
+    gap: 0.7rem;
+    margin-top: 3.5rem;
+  }
+
+  .contact-closing p {
+    font-size: 1.3rem;
+  }
+
+  .contact-closing-mark {
+    font-size: 1rem;
+  }
+
+}
+
+/* =========================================
+   ACCESIBILIDAD
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .contact-option,
+  .contact-option-arrow {
+    transition: none;
+  }
+
+}

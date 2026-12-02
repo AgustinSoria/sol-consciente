@@ -1,59 +1,92 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@400;500;600;700&display=swap');
+
+/* =========================================
+   CONSCIENCIA DIVINA — IDENTIDAD GLOBAL
+========================================= */
+
 :root {
-  /* Identidad visual Sol-Consciente */
-  --color-celeste: #D0E0FA;
-  --color-lila: #E5DFFA;
-  --color-violeta: #6654E8;
-  --color-violeta-profundo: #30266F;
-  --color-blanco-lavanda: #FFFCFF;
+  /* Paleta principal */
+  --color-ivory: #FAF8F5;
+  --color-lavender: #EAE3F4;
+  --color-pink: #F4E9EF;
+  --color-sky: #DFECF8;
 
-  /* Colores semánticos globales */
-  --color-marfil: var(--color-celeste);
-  --color-surface: var(--color-blanco-lavanda);
-  --color-sand: var(--color-lila);
-  --color-sage: var(--color-celeste);
-  --color-terracotta: var(--color-violeta);
-  --color-text: #292544;
-  --color-muted: #5E5A76;
-  --color-border: #D6D0ED;
+  /* Colores de identidad */
+  --color-violet: #6554E8;
+  --color-violet-dark: #5040CC;
+  --color-plum: #302B46;
 
-  /* Elementos de interfaz */
-  --color-primary: var(--color-violeta);
-  --color-primary-dark: var(--color-violeta-profundo);
-  --color-background: var(--color-celeste);
-  --color-dark: var(--color-text);
-  --color-button: var(--color-violeta);
-  --color-button-hover: var(--color-violeta-profundo);
-  --color-button-text: var(--color-blanco-lavanda);
+  /* Colores funcionales */
+  --color-white: #FFFFFF;
+  --color-text: var(--color-plum);
+  --color-text-muted: #716B78;
+  --color-background: var(--color-ivory);
+  --color-surface: var(--color-white);
+  --color-primary: var(--color-violet);
+  --color-primary-hover: var(--color-violet-dark);
+  --color-primary-text: var(--color-white);
+  --color-border: #E7E0E5;
+
+  /* Tipografías */
   --font-heading: 'Cormorant Garamond', serif;
-  --font-body: 'Manrope', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
 
-    /* Espaciado horizontal general */
-  /* --container-width: 1280px; */
+  /* Dimensiones */
+  --container-width: 1280px;
   --container-padding: clamp(1.25rem, 5vw, 4rem);
 
-  /* Espaciado vertical */
+  /* Espaciados */
   --section-space: clamp(4rem, 7vw, 7rem);
+
+  /* Bordes y radios */
+  --radius-button: 999px;
+  --radius-card: 18px;
+  --radius-small: 8px;
+
+  /* Sombras */
+  --shadow-soft: 0 8px 30px rgb(48 43 70 / 6%);
+  --shadow-medium: 0 12px 40px rgb(48 43 70 / 10%);
+
+  /* Transiciones */
+  --transition-base: 250ms ease;
+
+  /* Compatibilidad temporal con componentes existentes */
+  --color-marfil: var(--color-ivory);
+  --color-sand: var(--color-lavender);
+  --color-sage: var(--color-sky);
+  --color-terracotta: var(--color-violet);
+  --color-dark: var(--color-plum);
+  --color-violeta: var(--color-violet);
+  --color-violeta-profundo: var(--color-violet-dark);
+  --color-blanco-lavanda: var(--color-white);
 }
 
-* {
+/* =========================================
+   RESET Y CONFIGURACIÓN GENERAL
+========================================= */
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 html {
   scroll-behavior: smooth;
-  scroll-padding-top: 6rem;
+  scroll-padding-top: 0px;
 }
 
 body {
   margin: 0;
-  background: var(--color-background);
+  background-color: var(--color-background);
   color: var(--color-text);
   font-family: var(--font-body);
-  font-size: 1rem;
-  line-height: 1.7;
+  font-size: 0.95rem;
+  font-weight: 400;
+  line-height: 1.75;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 body,
@@ -64,11 +97,49 @@ select {
   font-family: var(--font-body);
 }
 
+button,
+input,
+textarea,
+select {
+  font-size: inherit;
+}
+
+button {
+  color: inherit;
+}
+
+img,
+video {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* =========================================
+   TIPOGRAFÍA
+========================================= */
+
 h1,
 h2,
 h3,
-h4 {
+h4,
+h5,
+h6 {
   margin: 0;
+  color: var(--color-plum);
   font-family: var(--font-heading);
   font-weight: 500;
   line-height: 1.1;
@@ -87,93 +158,134 @@ h3 {
   font-size: clamp(1.65rem, 3vw, 2.5rem);
 }
 
+h4 {
+  font-size: clamp(1.3rem, 2.5vw, 1.8rem);
+}
+
 p {
   margin: 0 0 1rem;
 }
 
-a {
-  color: inherit;
-  text-decoration: none;
+strong {
+  font-weight: 600;
 }
 
-button,
-a {
-  -webkit-tap-highlight-color: transparent;
-}
-
-button {
-  color: inherit;
-}
-
-img,
-video {
-  display: block;
-  max-width: 100%;
-}
-
-img {
-  height: auto;
-}
-
-section[id] {
-  scroll-margin-top: 6rem;
-}
+/* =========================================
+   CONTENEDORES
+========================================= */
 
 .container {
   width: min(
     calc(100% - (2 * var(--container-padding))),
     var(--container-width)
   );
-  padding:20px;
   margin-inline: auto;
 }
+
+/* =========================================
+   SECCIONES
+========================================= */
 
 .section {
   padding-block: var(--section-space);
 }
 
+section[id] {
+  scroll-margin-top: 0;
+}
+
+/* Fondos reutilizables para las secciones */
+
+.section--ivory {
+  background-color: var(--color-ivory);
+}
+
+.section--lavender {
+  background-color: var(--color-lavender);
+}
+
+.section--pink {
+  background-color: var(--color-pink);
+}
+
+.section--sky {
+  background-color: var(--color-sky);
+}
+
+/* =========================================
+   BOTONES
+========================================= */
+
 .button {
   display: inline-flex;
+  min-height: 48px;
   align-items: center;
   justify-content: center;
-  min-height: 48px;
-  padding: 0.75rem 1.5rem;
+  gap: 0.5rem;
+
+  padding: 0.8rem 1.7rem;
+
   border: 1px solid transparent;
   border-radius: var(--radius-button);
-  font-size: 0.9rem;
+
+  font-family: var(--font-body);
+  font-size: 0.85rem;
   font-weight: 600;
   text-align: center;
+
   cursor: pointer;
+
   transition:
     background-color var(--transition-base),
     color var(--transition-base),
-    border-color var(--transition-base);
+    border-color var(--transition-base),
+    transform var(--transition-base),
+    box-shadow var(--transition-base);
 }
 
 .button--primary {
-  background: var(--color-dark);
-  color: var(--color-surface);
+  background-color: var(--color-violet);
+  color: var(--color-white);
 }
 
 .button--primary:hover {
-  background: var(--color-terracotta);
+  background-color: var(--color-violet-dark);
+  box-shadow: var(--shadow-soft);
+  transform: translateY(-2px);
 }
 
 .button--secondary {
-  border-color: var(--color-dark);
-  background: transparent;
-  color: var(--color-dark);
+  border-color: var(--color-violet);
+  background-color: transparent;
+  color: var(--color-violet);
 }
 
 .button--secondary:hover {
-  background: var(--color-sand);
+  background-color: var(--color-violet);
+  color: var(--color-white);
+}
+
+/* =========================================
+   ELEMENTOS GENERALES
+========================================= */
+
+::selection {
+  background-color: var(--color-lavender);
+  color: var(--color-plum);
 }
 
 a:focus-visible,
-button:focus-visible {
-  outline: 3px solid var(--color-terracotta);
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible,
+select:focus-visible {
+  outline: 3px solid var(--color-violet);
   outline-offset: 4px;
 }
+
+/* =========================================
+   RESPONSIVE
+========================================= */
 
 @media (min-width: 600px) {
   :root {
@@ -186,6 +298,10 @@ button:focus-visible {
     --section-space: clamp(5rem, 8vw, 8rem);
   }
 }
+
+/* =========================================
+   ACCESIBILIDAD: MOVIMIENTO REDUCIDO
+========================================= */
 
 @media (prefers-reduced-motion: reduce) {
   *,
