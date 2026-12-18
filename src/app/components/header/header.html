@@ -48,6 +48,41 @@
       >
         Contactar
       </a>
+
+      @if (authService.isAuthenticated()) {
+        <a
+          class="auth-link"
+          routerLink="/account"
+          (click)="closeMenu()"
+        >
+          Mi cuenta
+        </a>
+
+        <button
+          class="auth-link logout-link"
+          type="button"
+          [disabled]="isLoggingOut"
+          (click)="logout()"
+        >
+          {{ isLoggingOut ? 'Cerrando sesión...' : 'Cerrar sesión' }}
+        </button>
+      } @else {
+        <a
+          class="auth-link"
+          routerLink="/login"
+          (click)="closeMenu()"
+        >
+          Iniciar sesión
+        </a>
+
+        <a
+          class="auth-link"
+          routerLink="/register"
+          (click)="closeMenu()"
+        >
+          Registrarse
+        </a>
+      }
     </nav>
 
   </div>

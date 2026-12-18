@@ -1,0 +1,76 @@
+
+<main class="account-page">
+  <section class="account-container">
+
+    <div class="account-heading">
+      <span class="account-eyebrow">CONSCIENCIA DIVINA</span>
+
+      <h1>Mi espacio personal</h1>
+
+      <p>
+        Un lugar para seguir conectando con vos y acompañar
+        tu camino de bienestar.
+      </p>
+    </div>
+
+    <div class="account-card">
+
+      <div class="account-welcome">
+        <div class="account-avatar">
+          <span>{{ fullName.charAt(0).toUpperCase() }}</span>
+        </div>
+
+        <div>
+          <span class="account-label">BIENVENIDA</span>
+          <h2>{{ fullName }}</h2>
+          <p>{{ email }}</p>
+        </div>
+      </div>
+
+      <div class="account-divider"></div>
+
+      <div class="account-information">
+        <h3>Datos de tu cuenta</h3>
+
+        <div class="account-detail">
+          <span>Nombre</span>
+          <strong>{{ fullName }}</strong>
+        </div>
+
+        <div class="account-detail">
+          <span>Correo electrónico</span>
+          <strong>{{ email }}</strong>
+        </div>
+
+        <div class="account-detail">
+          <span>Estado</span>
+          <strong class="account-status">
+            <span class="status-dot"></span>
+            Cuenta activa
+          </strong>
+        </div>
+      </div>
+
+      <div class="account-divider"></div>
+
+      <div class="account-future">
+        <h3>Tu espacio personal</h3>
+
+        <p>
+          Próximamente vas a encontrar acá tus suscripciones,
+          experiencias y contenidos exclusivos de Consciencia Divina.
+        </p>
+      </div>
+
+      <button
+        class="button button--secondary account-logout"
+        type="button"
+        (click)="logout()"
+      >
+        Cerrar sesión
+      </button>
+
+    </div>
+
+  </section>
+</main>
